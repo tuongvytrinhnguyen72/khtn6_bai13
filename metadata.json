@@ -1,0 +1,8 @@
+{
+  "name": "Remix Tìm hiểu quy trình sản xuất vôi sống và clinker",
+  "description": "Ứng dụng mô phỏng 3D tương tác quy trình nung vôi trong lò đứng (Hình 13.3) và sản xuất clinker trong lò quay xi măng (Hình 13.4).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
